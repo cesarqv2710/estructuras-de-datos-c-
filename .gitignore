@@ -9,3 +9,6 @@ Release/
 *.ilk
 *.exe 
 estructu.*/
+build/
+build-*/
+CMakeLists.txt.user
