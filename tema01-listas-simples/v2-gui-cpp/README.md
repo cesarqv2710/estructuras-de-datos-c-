@@ -1,5 +1,7 @@
 # v2: Interfaz gráfica (C++ con Qt)
+
 ![MesaTech](captura.png)
+
 La misma lista enlazada simple de la v1, ahora con ventana: formulario para registrar,
 búsqueda por código, tabla con los tickets, y botones para resolver y eliminar.
 
