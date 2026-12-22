@@ -17,7 +17,7 @@ string limpiarEspacios(const string& texto) {
 int main() {
 
     ejecutarPruebas();
-    return 0;
+    
 
     GestorTickets gestor;
     int opcion = 0;
